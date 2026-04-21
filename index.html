@@ -4,6 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Onamigiri | Energi Praktis Setiap Hari</title>
+    <meta
+      name="description"
+      content="Onamigiri menyajikan onigiri premium siap kirim cepat untuk menemani harimu. Praktis, higienis, dan penuh rasa."
+    />
+    <meta property="og:title" content="Onamigiri | Energi Praktis Setiap Hari" />
+    <meta
+      property="og:description"
+      content="Onigiri premium dengan isian melimpah, siap kirim cepat. Cek menu favoritmu dan pesan sekarang."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="Onamigiri.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css" />
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
@@ -28,13 +41,46 @@
             >Kenapa Kami?</a
           >
           <a href="#menu" class="hover:text-orange-600 transition">Menu</a>
+          <a href="#promo-bundle" class="hover:text-orange-600 transition">Promo</a>
           <a href="#testimoni" class="hover:text-orange-600 transition"
             >Testimoni</a
           >
           <a href="#lokasi" class="hover:text-orange-600 transition">Lokasi</a>
           <a
-            href="#"
+            href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20ingin%20pesan%20hari%20ini"
             class="bg-orange-600 text-white px-6 py-2 rounded-full hover:bg-orange-700 transition"
+            >Order Sekarang</a
+          >
+        </div>
+        <button
+          id="mobile-menu-button"
+          type="button"
+          class="md:hidden inline-flex items-center justify-center rounded-lg p-2 text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-orange-500"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Buka menu navigasi"
+        >
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="md:hidden hidden border-t border-slate-100 bg-white">
+        <div class="container mx-auto px-6 py-4 flex flex-col gap-4 text-sm font-semibold">
+          <a href="#home" class="hover:text-orange-600 transition">Home</a>
+          <a href="#manfaat" class="hover:text-orange-600 transition">Kenapa Kami?</a>
+          <a href="#menu" class="hover:text-orange-600 transition">Menu</a>
+          <a href="#promo-bundle" class="hover:text-orange-600 transition">Promo</a>
+          <a href="#testimoni" class="hover:text-orange-600 transition">Testimoni</a>
+          <a href="#lokasi" class="hover:text-orange-600 transition">Lokasi</a>
+          <a
+            href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20ingin%20pesan%20hari%20ini"
+            class="inline-flex justify-center bg-orange-600 text-white px-4 py-3 rounded-xl hover:bg-orange-700 transition"
             >Order Sekarang</a
           >
         </div>
@@ -54,16 +100,26 @@
             Energi Besar dalam
             <span class="text-orange-600">Satu Genggaman.</span>
           </h1>
-          <p class="text-lg text-slate-600 mb-8 max-w-lg">
-            Dibuat dari beras Jepang pilihan dan isian premium. Onamigiri adalah
-            solusi makan praktis tanpa mengorbankan rasa.
+          <p class="text-lg text-slate-600 mb-4 max-w-lg">
+            Onigiri premium dengan rasa autentik Jepang, siap kirim cepat untuk
+            bikin harimu tetap bertenaga tanpa repot.
           </p>
-          <div class="flex gap-4">
+          <p class="text-sm font-semibold text-slate-500 mb-8">
+            ⭐ 4.9/5 dari 500+ pesanan | Higienis, fresh, dan dibuat harian
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
             <a
               href="#menu"
               class="bg-slate-900 text-white px-8 py-4 rounded-2xl font-bold hover:bg-orange-600 transition shadow-lg shadow-slate-200"
             >
               Cek Menu
+            </a>
+            <a
+              href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20ingin%20pesan%20hari%20ini"
+              target="_blank"
+              class="bg-orange-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-orange-700 transition shadow-lg shadow-orange-200"
+            >
+              Pesan via WA
             </a>
           </div>
         </div>
@@ -76,10 +132,29 @@
             class="absolute w-72 h-72 bg-orange-200/50 rounded-full blur-3xl -z-10"
           ></div>
           <img
-            src="Onamigiri.jpg"
+            src="Onamigiri.png"
             alt="Hero Onamigiri"
             class="w-full max-w-md rounded-[3rem] shadow-2xl floating-anim border-8 border-white"
           />
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white pb-16">
+      <div class="container mx-auto px-6" data-aos="fade-up">
+        <div
+          class="trust-strip rounded-3xl border border-orange-100 bg-orange-50/60 px-6 py-6 md:px-10"
+        >
+          <p class="text-center text-sm font-semibold text-slate-500 mb-5">
+            Dipercaya pelanggan harian dan tersedia di platform favorit
+          </p>
+          <div class="flex flex-wrap justify-center gap-3 md:gap-4">
+            <span class="trust-pill">500+ Pesanan/Bulan</span>
+            <span class="trust-pill">Rating 4.9/5</span>
+            <span class="trust-pill">Tersedia di GoFood</span>
+            <span class="trust-pill">Tersedia di GrabFood</span>
+            <span class="trust-pill">Higienis & Fresh Harian</span>
+          </div>
         </div>
       </div>
     </section>
@@ -148,11 +223,12 @@
             data-aos="flip-left"
             data-aos-delay="100"
           >
+            <span class="menu-badge">Best Seller</span>
             <div
               class="overflow-hidden rounded-2xl mb-6 h-64 flex items-center justify-center bg-gray-50"
             >
               <img
-                src="Onamigiri.jpg"
+                src="Onamigiri.png"
                 alt="Chicken Teriyaki"
                 class="w-4/5 h-auto object-contain transition-transform duration-500 group-hover:scale-105"
               />
@@ -170,10 +246,10 @@
               <p class="text-orange-600 font-bold text-lg mb-6">Rp 10.000</p>
             </div>
             <a
-              href="https://wa.me/6281234567890?text=Pesan%20Chicken%20Teriyaki"
+              href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20mau%20pesan%202x%20Chicken%20Teriyaki"
               target="_blank"
               class="w-full bg-white text-orange-600 py-3 rounded-xl font-bold text-center border-2 border-orange-600 hover:bg-orange-600 hover:text-white transition duration-300"
-              >Pesan via WA</a
+              >Tambah ke Pesanan WA</a
             >
           </div>
 
@@ -182,11 +258,12 @@
             data-aos="flip-left"
             data-aos-delay="200"
           >
+            <span class="menu-badge">Favorit Keluarga</span>
             <div
               class="overflow-hidden rounded-2xl mb-6 h-64 flex items-center justify-center bg-gray-50"
             >
               <img
-                src="Onamigiri.jpg"
+                src="Onamigiri.png"
                 alt="Chicken Teriyaki Mayo"
                 class="w-4/5 h-auto object-contain transition-transform duration-500 group-hover:scale-105"
               />
@@ -204,10 +281,10 @@
               <p class="text-orange-600 font-bold text-lg mb-6">Rp 10.000</p>
             </div>
             <a
-              href="https://wa.me/6281234567890?text=Pesan%20Chicken%20Teriyaki%20Mayo"
+              href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20mau%20pesan%202x%20Chicken%20Teriyaki%20Mayo"
               target="_blank"
               class="w-full bg-white text-orange-600 py-3 rounded-xl font-bold text-center border-2 border-orange-600 hover:bg-orange-600 hover:text-white transition duration-300"
-              >Pesan via WA</a
+              >Tambah ke Pesanan WA</a
             >
           </div>
 
@@ -216,11 +293,12 @@
             data-aos="flip-left"
             data-aos-delay="300"
           >
+            <span class="menu-badge">Pedas Andalan</span>
             <div
               class="overflow-hidden rounded-2xl mb-6 h-64 flex items-center justify-center bg-gray-50"
             >
               <img
-                src="Onamigiri.jpg"
+                src="Onamigiri.png"
                 alt="Chicken Spicy"
                 class="w-4/5 h-auto object-contain transition-transform duration-500 group-hover:scale-105"
               />
@@ -238,10 +316,88 @@
               <p class="text-orange-600 font-bold text-lg mb-6">Rp 10.000</p>
             </div>
             <a
-              href="https://wa.me/6281234567890?text=Pesan%20Chicken%20Spicy"
+              href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20mau%20pesan%202x%20Chicken%20Spicy"
               target="_blank"
               class="w-full bg-white text-orange-600 py-3 rounded-xl font-bold text-center border-2 border-orange-600 hover:bg-orange-600 hover:text-white transition duration-300"
-              >Pesan via WA</a
+              >Tambah ke Pesanan WA</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promo-bundle" class="py-24 bg-slate-50">
+      <div class="container mx-auto px-6 max-w-6xl">
+        <div class="text-center mb-12" data-aos="fade-up">
+          <span
+            id="promo-variant-pill"
+            class="inline-flex px-4 py-1.5 rounded-full bg-orange-100 text-orange-700 text-xs font-bold tracking-wide mb-4"
+            >PROMO TERBATAS</span
+          >
+          <h2 id="promo-heading" class="text-3xl font-extrabold mb-3">
+            Bundle Hemat Minggu Ini
+          </h2>
+          <p id="promo-subheading" class="text-slate-500 max-w-2xl mx-auto">
+            Lebih hemat untuk stok sarapan kantor atau camilan keluarga. Berlaku
+            selama hitung mundur promo masih berjalan.
+          </p>
+          <div id="promo-timer" class="promo-timer mt-6">
+            <span id="promo-days">00</span>
+            <span class="promo-separator">:</span>
+            <span id="promo-hours">00</span>
+            <span class="promo-separator">:</span>
+            <span id="promo-minutes">00</span>
+            <span class="promo-separator">:</span>
+            <span id="promo-seconds">00</span>
+          </div>
+          <p id="promo-caption" class="text-xs text-slate-500 mt-2">
+            Hari : Jam : Menit : Detik
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div
+            class="promo-card bg-white rounded-3xl p-8 border border-slate-100 shadow-sm"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <p class="text-sm font-bold text-orange-600 mb-2">Bundle Kantoran</p>
+            <h3 class="text-2xl font-extrabold mb-2">3 Onigiri Hemat</h3>
+            <p class="text-slate-500 mb-5">
+              Cocok untuk stok sarapan 1-2 hari. Bisa mix varian favorit.
+            </p>
+            <div class="flex items-end gap-3 mb-7">
+              <p class="text-3xl font-black text-slate-900">Rp 27.000</p>
+              <p class="text-sm line-through text-slate-400">Rp 30.000</p>
+            </div>
+            <a
+              href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20mau%20pesan%20Bundle%203%20Onigiri%20Hemat%20(Rp27.000)"
+              target="_blank"
+              class="inline-flex w-full justify-center bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-orange-600"
+              >Ambil Promo 3 Pcs</a
+            >
+          </div>
+
+          <div
+            class="promo-card bg-white rounded-3xl p-8 border border-orange-200 shadow-sm relative overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <span class="absolute top-4 right-4 promo-chip">Paling Laris</span>
+            <p class="text-sm font-bold text-orange-600 mb-2">Bundle Keluarga</p>
+            <h3 class="text-2xl font-extrabold mb-2">6 Onigiri Super Hemat</h3>
+            <p class="text-slate-500 mb-5">
+              Pilihan ideal untuk sharing di rumah atau tim kecil di kantor.
+            </p>
+            <div class="flex items-end gap-3 mb-7">
+              <p class="text-3xl font-black text-slate-900">Rp 52.000</p>
+              <p class="text-sm line-through text-slate-400">Rp 60.000</p>
+            </div>
+            <a
+              href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20mau%20pesan%20Bundle%206%20Onigiri%20Super%20Hemat%20(Rp52.000)"
+              target="_blank"
+              class="inline-flex w-full justify-center bg-orange-600 text-white py-3 rounded-xl font-bold hover:bg-orange-700"
+              >Ambil Promo 6 Pcs</a
             >
           </div>
         </div>
@@ -256,38 +412,71 @@
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div
-            class="bg-slate-50 p-8 rounded-3xl border border-slate-100"
+            class="testimonial-card bg-slate-50 p-8 rounded-3xl border border-slate-100"
             data-aos="fade-up"
           >
+            <p class="text-orange-500 text-sm font-bold tracking-wider mb-4">★★★★★</p>
             <p class="text-slate-600 italic mb-6">
               "Onigiri paling pulen yang pernah saya coba. Isiannya tidak pelit
               dan saus teriyakinya pas banget!"
             </p>
-            <h5 class="font-bold text-orange-600">- Sarah, Jakarta</h5>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-11 h-11 rounded-full bg-orange-100 text-orange-700 font-bold flex items-center justify-center"
+              >
+                S
+              </div>
+              <div>
+                <h5 class="font-bold text-orange-600 leading-tight">Sarah</h5>
+                <p class="text-xs text-slate-500">Jakarta</p>
+              </div>
+            </div>
           </div>
           <div
-            class="bg-slate-50 p-8 rounded-3xl border border-slate-100"
+            class="testimonial-card bg-slate-50 p-8 rounded-3xl border border-slate-100"
             data-aos="fade-up"
             data-aos-delay="200"
             style="animation-delay: 100ms"
           >
+            <p class="text-orange-500 text-sm font-bold tracking-wider mb-4">★★★★★</p>
             <p class="text-slate-600 italic mb-6">
               "Praktis buat sarapan di kantor. Bungkusnya rapi dan higienis.
               Recommended!"
             </p>
-            <h5 class="font-bold text-orange-600">- Budi, Depok</h5>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-11 h-11 rounded-full bg-orange-100 text-orange-700 font-bold flex items-center justify-center"
+              >
+                B
+              </div>
+              <div>
+                <h5 class="font-bold text-orange-600 leading-tight">Budi</h5>
+                <p class="text-xs text-slate-500">Depok</p>
+              </div>
+            </div>
           </div>
           <div
-            class="bg-slate-50 p-8 rounded-3xl border border-slate-100"
+            class="testimonial-card bg-slate-50 p-8 rounded-3xl border border-slate-100"
             data-aos="fade-up"
             data-aos-delay="400"
             style="animation-delay: 200ms"
           >
+            <p class="text-orange-500 text-sm font-bold tracking-wider mb-4">★★★★★</p>
             <p class="text-slate-600 italic mb-6">
               "Anak-anak suka banget sama varian Chicken Mayo-nya. Langganan
               setiap minggu!"
             </p>
-            <h5 class="font-bold text-orange-600">- Ibu Linda</h5>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-11 h-11 rounded-full bg-orange-100 text-orange-700 font-bold flex items-center justify-center"
+              >
+                L
+              </div>
+              <div>
+                <h5 class="font-bold text-orange-600 leading-tight">Ibu Linda</h5>
+                <p class="text-xs text-slate-500">Jakarta Selatan</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -449,6 +638,13 @@
         <span>Pesan Sekarang</span>
       </a>
     </section>
+    <a
+      href="https://wa.me/6281234567890?text=Halo%20Onamigiri,%20saya%20ingin%20pesan%20hari%20ini"
+      target="_blank"
+      class="mobile-sticky-cta"
+    >
+      Pesan Sekarang via WhatsApp
+    </a>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>

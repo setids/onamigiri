@@ -5,8 +5,22 @@ html {
 }
 
 body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 /* 2. Custom Selection Color */
@@ -76,6 +90,35 @@ body {
     0 8px 10px -6px rgb(0 0 0 / 0.05);
 }
 
+.menu-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-bottom: 14px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #ffedd5;
+  color: #c2410c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.trust-strip {
+  box-shadow: 0 18px 35px -28px rgba(249, 115, 22, 0.45);
+}
+
+.trust-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #fed7aa;
+  background: #fff;
+  color: #9a3412;
+  font-size: 12px;
+  font-weight: 700;
+}
+
 /* 6. Footer Link Animations */
 footer ul a {
   position: relative;
@@ -100,6 +143,7 @@ footer ul a:hover::after {
 /* Menambahkan teks samar di latar belakang */
 #manfaat {
   position: relative;
+  overflow: hidden;
 }
 #manfaat::before {
   content: "PREMIUM";
@@ -117,6 +161,82 @@ footer ul a:hover::after {
 .group a:last-child:hover {
   transform: translateY(-3px);
   box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.3);
+}
+
+a[class*="bg-"] {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+a[class*="bg-"]:hover {
+  transform: translateY(-2px);
+}
+
+a:focus-visible {
+  outline: 3px solid rgba(249, 115, 22, 0.35);
+  outline-offset: 2px;
+}
+
+.testimonial-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  border-color: #fdba74;
+  box-shadow: 0 16px 28px -20px rgba(249, 115, 22, 0.45);
+}
+
+.promo-timer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: #0f172a;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.promo-timer span {
+  min-width: 30px;
+  text-align: center;
+}
+
+.promo-separator {
+  color: #fb923c;
+  min-width: auto;
+}
+
+.promo-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.promo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 32px -20px rgba(15, 23, 42, 0.25);
+}
+
+.promo-chip {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #fff7ed;
+  color: #c2410c;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid #fed7aa;
 }
 
 /* Memberikan efek kedalaman pada peta */
@@ -160,15 +280,56 @@ footer ul a:hover::after {
   background-color: #128c7e;
 }
 
+.mobile-sticky-cta {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 14px;
+  z-index: 9998;
+  display: none;
+  justify-content: center;
+  border-radius: 14px;
+  background: #f97316;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 14px 16px;
+  box-shadow: 0 10px 20px rgba(249, 115, 22, 0.35);
+}
+
 /* Optimasi Khusus Layar HP (Responsive) */
 @media (max-width: 768px) {
+  body {
+    padding-bottom: 72px;
+  }
+
+  #manfaat::before {
+    left: -2%;
+    top: 6%;
+    font-size: 5rem;
+  }
+
   .whatsapp-float {
-    bottom: 20px; /* Jarak sedikit lebih rapat di HP */
+    display: none;
+  }
+
+  .mobile-sticky-cta {
+    display: inline-flex;
+  }
+
+  .whatsapp-float {
+    bottom: 20px;
     right: 20px;
-    padding: 12px 18px; /* Padding lebih kecil agar tidak makan tempat */
+    padding: 12px 18px;
     font-size: 14px;
   }
 
-  /* Opsional: Jika ingin hanya ikon saja di HP agar layar lebih lega */
-  /* .whatsapp-float span { display: none; } */
+  .promo-timer {
+    font-size: 14px;
+    gap: 6px;
+  }
+
+  .promo-timer span {
+    min-width: 24px;
+  }
 }
